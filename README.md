@@ -20,6 +20,13 @@ It systematically explores all possible states (combinations of water levels in 
 For styles I used Tailwind and Daisy UI components.
 Also, I managed my form using react-hook-form.
 
+### Tests
+
+I used vitest to manage my tests.
+For running the tests:
+
+    npm run test
+
 ### Deploy
 This program is also deployed at: https://challenge-2-palorma.netlify.app/
 
